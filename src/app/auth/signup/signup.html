@@ -1,0 +1,12 @@
+<p>signup works!</p>
+<div>
+  <form [formGroup]="form" (submit)="signUpEmail()" >
+    <label for="">Nom de l'utilisateur</label>
+    <input type="text" formControlName="name">
+    <label for="">Email</label>
+    <input type="email"  formControlName="email">
+    <label for="" >Mot de passe</label>
+    <input type="text" formControlName="password">
+    <button type="submit">envoyer</button>
+  </form>
+</div>
