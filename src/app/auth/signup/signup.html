@@ -1,12 +1,32 @@
-<p>signup works!</p>
-<div>
-  <form [formGroup]="form" (submit)="signUpEmail()" >
-    <label for="">Nom de l'utilisateur</label>
-    <input type="text" formControlName="name">
-    <label for="">Email</label>
-    <input type="email"  formControlName="email">
-    <label for="" >Mot de passe</label>
-    <input type="text" formControlName="password">
-    <button type="submit">envoyer</button>
-  </form>
+<p-toast> </p-toast>
+
+<div class="flex justify-content-center">
+  <p-card header="signup"  >
+    <div>
+      <form [formGroup]="form" (submit)="signUpEmail()" >
+        <div class="field">
+          <label for="">Nom de l'utilisateur</label>
+          <input pInputText class="w-full" type="email"  formControlName="name" >
+        </div>
+        <div class="field">
+          <label for="">Email</label>
+          <input pInputText class="w-full" type="email"  formControlName="email" >
+        </div>
+        <div class="field">
+          <label>Mot de passe</label>
+          <p-password formControlName="password"
+                      class="w-full"
+                      inputStyleClass="w-full"
+                      placeholder="••••••••"
+                      [feedback]="false"
+                      [toggleMask]="true"
+          />
+        </div>
+          <p-button type="submit" [disabled]="form.invalid" label="s'inscrire"/>
+
+
+      </form>
+    </div>
+
+  </p-card>
 </div>

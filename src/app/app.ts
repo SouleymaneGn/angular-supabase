@@ -1,12 +1,11 @@
 import { Component, OnInit, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { User } from '@supabase/supabase-js';
-import { Login } from "./auth/login/login";
 import { Signup } from "./auth/signup/signup";
+import {VerifyEmail} from './auth/verify-email/verify-email';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Signup],
+  imports: [RouterOutlet, Signup, VerifyEmail],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
@@ -15,5 +14,5 @@ export class App   {
 
   }
   protected readonly title = signal('angular-supabase');
-  
+
 }

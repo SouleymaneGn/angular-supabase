@@ -1,5 +1,5 @@
 <div class="flex justify-content-center">
-  <p-card header="login"  >
+  <p-card subheader="login"  >
     <div>
       <form [formGroup]="form" (submit)="signInWithEmail()" >
         <div class="field">
@@ -16,7 +16,7 @@
                       [toggleMask]="true"
           />
         </div>
-        <p-button type="submit" [disabled]="form.invalid" label="connexion"/>
+        <p-button type="submit" [disabled]="form.invalid" label="se connecter"/>
       </form>
     </div>
 
